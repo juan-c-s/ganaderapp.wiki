@@ -14,4 +14,4 @@ Para correr Laravel Pint, ejecuta el siguiente comando:
 ```
 
 
-Si quieres cambiar el estilo, puedes modificar el archivo pint.json
+Si desea cambiar el estilo, puede modificar el archivo pint.json ubicado en el directorio principal.
