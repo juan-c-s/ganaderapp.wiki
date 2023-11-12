@@ -9,6 +9,9 @@ composer require laravel/pint --dev
 ```
 
 Correr
+```bash
 ./vendor/bin/pint
+```
+
 
 Si quieres cambiar el estilo, puedes modificar el archivo pint.json
