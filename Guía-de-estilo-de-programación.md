@@ -8,7 +8,7 @@ Si tienes una versión vieja de Laravel, correr este comando
 composer require laravel/pint --dev
 ```
 
-Correr
+Para correr Laravel Pint, ejecuta el siguiente comando:
 ```bash
 ./vendor/bin/pint
 ```
