@@ -1,4 +1,3 @@
-Wiki
 
 [Entregable](https://eafit-my.sharepoint.com/:w:/g/personal/sbetancurb_eafit_edu_co/Ed6GRxwCUKNNua0x9g-Js-cBc7SuWnDzCqGSUAsAd8fZ2w?e=Nd42XZ)
 
