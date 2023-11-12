@@ -5,6 +5,10 @@ Wiki
 [Reglas](https://docs.google.com/document/d/1QSxHP9R8cpuNaUWC2CXWYVUqbDgXw_K9LkiwZsBXHEA/edit?usp=sharing) 
 [Manejo de Tareas con Notion](https://www.notion.so/79c1afab2f7b4fe4aa1d0691c9f999f9?v=946df1e903854cc1bfe3285a6733c541) 
 
+El proyecto que estamos proponiendo es la creación de una plataforma web dedicada a la comercialización y promoción de productos ganaderos, así como la organización y divulgación de eventos relacionados con la ganadería.
+
+
+
 4 Funcionalidades interesantes:
 
 Buscar eventos que ocurran en una fecha
