@@ -1,7 +1,7 @@
 Wiki
 
 [Entregable](https://eafit-my.sharepoint.com/:w:/g/personal/sbetancurb_eafit_edu_co/Ed6GRxwCUKNNua0x9g-Js-cBc7SuWnDzCqGSUAsAd8fZ2w?e=Nd42XZ)
-[Estilo de programación](https://docs.google.com/document/d/1fHbAGjj9BOoHhTx0iBzj0MRfmZMtTli_a5JKGyBzV14/edit?usp=sharing) 
+[Estilo de programación](https://github.com/juan-c-s/ganaderapp/wiki/Gu%C3%ADa-de-estilo-de-programaci%C3%B3n) 
 [Reglas](https://github.com/juan-c-s/ganaderapp/wiki/Reglas-de-Programaci%C3%B3n) 
 [Manejo de Tareas con Notion](https://www.notion.so/79c1afab2f7b4fe4aa1d0691c9f999f9?v=946df1e903854cc1bfe3285a6733c541) 
 
