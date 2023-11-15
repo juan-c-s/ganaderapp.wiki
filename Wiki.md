@@ -31,3 +31,7 @@ resources/views/product/index.blade.php (linea 9-12)
 public/js/product/filterBySupplier.js
 routes/api.php
 app/Http/Controllers/api/ProductApiController.php
+![AdminPanel](https://github.com/juan-c-s/ganaderapp/assets/63207344/cd8e400f-fb79-4bcf-8315-d73695b1f14f)
+![Cart](https://github.com/juan-c-s/ganaderapp/assets/63207344/7d1368b5-1c17-45da-83c8-0135337fb773)
+![Reviews](https://github.com/juan-c-s/ganaderapp/assets/63207344/b73e1a08-8522-4710-a99b-97419de9c5dd)
+
