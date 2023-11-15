@@ -23,9 +23,8 @@ Middleware para que solo el creador y el admin puedan actualizar y borrar los pr
 app/Http/Middleware/ProductOwnerMiddleware.php
 resources/views/product/show.blade.php (línea 34 - 50)
 
-Para cada Evento, se guarda el clima del lugar asociado
-/Users/juancamilosalazar/Desktop/si/Universidad/VII/Topicos Software/ganaderapp/app/Http/Controllers/EventController.php
-
+Al mostrar todos los eventos, se busca el clima del lugar de cada evento cada 5 horas
+resources/views/event/index.blade.php
 
 Buscar Productos por supplier
 resources/views/product/index.blade.php (linea 9-12)
