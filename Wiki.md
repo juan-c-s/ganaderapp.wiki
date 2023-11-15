@@ -23,10 +23,8 @@ Middleware para que solo el creador y el admin puedan actualizar y borrar los pr
 app/Http/Middleware/ProductOwnerMiddleware.php
 resources/views/product/show.blade.php (línea 34 - 50)
 
-Admin puede borrar eventos y productos por nombre
-resources/views/admin/index.blade.php
-app/Http/Controllers/AdminController.php
-routes/web.php
+Para cada Evento, se guarda el clima del lugar asociado
+/Users/juancamilosalazar/Desktop/si/Universidad/VII/Topicos Software/ganaderapp/app/Http/Controllers/EventController.php
 
 
 Buscar Productos por supplier
