@@ -3,7 +3,7 @@ Proyecto por Simón Betancur, Dónovan Castrillón y Juan Camilo Salazar
 El proyecto que estamos proponiendo es la creación de una plataforma web dedicada a la comercialización y promoción de productos ganaderos, así como la organización y divulgación de eventos relacionados con la ganadería.
 
 
-[Entregable](https://eafit-my.sharepoint.com/:w:/g/personal/sbetancurb_eafit_edu_co/Ed6GRxwCUKNNua0x9g-Js-cBc7SuWnDzCqGSUAsAd8fZ2w?e=Nd42XZ)
+[Entregable](https://eafit-my.sharepoint.com/:w:/g/personal/jcsalazaru_eafit_edu_co/EXwHZxaBKfNMmfjz2qPbY0MBK7QUK_9N7_ifavrgdYqugw?e=VCPQkk)
 
 [Estilo de programación](https://github.com/juan-c-s/ganaderapp/wiki/Gu%C3%ADa-de-estilo-de-programaci%C3%B3n)
 
